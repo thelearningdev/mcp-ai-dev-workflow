@@ -16,6 +16,11 @@ dependencies = [
 [tool.setuptools]
 py-modules = ["client", "server"]
 
+[tool.uv.workspace]
+members = [
+    "homework",
+]
+
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
